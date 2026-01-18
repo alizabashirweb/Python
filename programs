@@ -1,0 +1,102 @@
+#poem
+print("Twinkle, twinkle, little star,\n"
+      "How I wonder what you are!\n"
+      "Up above the world so high,\n"
+      "Like a diamond in the sky.\n"
+      "Twinkle, twinkle, little star,\n"
+      "How I wonder what you are!")
+      
+#REPL ma table
+for i in range(1,11):
+ print(5*i)
+       #neg,posit,zero
+num=int(input('enter the number'))
+if num >0:
+    print('positive number')
+elif num <0:
+    print('negative number')
+elif num==0:
+    print('zero number')
+    start=int(input('enter a number'))
+stop=int(input('enter a number'))
+skip=int(input('enter a number'))
+for a in range(start,stop):
+
+    if a==skip:
+     contiune
+    print(a)
+    # if a%2==0:
+    #     print('even',a)
+    # else:
+    #     print('odd',a)
+
+#while loop
+t=1
+while t<=5:
+     print(t)
+     t+=1
+# for loop
+t={1,2,3,4,5}
+for i in t:
+    print(t)
+
+    # nested loop
+for i in range(1,4):
+   for j in range(2,3):
+      print(f'{i},{j}')
+      # break loop
+for a in range(1,10,1):
+      if a==7:
+        break
+      print(a)
+     # contiune loop
+for b in range(1,6):
+   if b ==4:
+      continue  #skip num
+   print(b)
+
+# pass loop
+# agr hm bd ma koi logic dalna ha is ky liye pass use hota ha 
+for e in range(1,5):
+   if e==3:
+      pass
+   print(e)
+
+a=float(input('enter a number'))
+b=float(input('enter a number'))
+choice=(input('enter a choice'))
+
+if choice=="+":
+      print('sum',a+b)
+elif choice=='*':
+     print('multiplicatin',a*b)
+elif choice=='-':
+     print('subtract',a-b)
+elif choice=='/':
+     print('division',a/b)
+else:
+     print('invalid choice')
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
